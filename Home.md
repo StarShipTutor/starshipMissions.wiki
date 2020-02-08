@@ -4,11 +4,12 @@ Welcome to the starshipmissions- wiki!
 
 ### Telescopes
 
-* Hubble
-* James Webb
+* Hubble - 2025, 2030
+* James Webb - 2030, 2040
 
 ### GEO Comsat Salvage and Renovation
 
 ## Cislunar Study Abroad Missions
 
 
+### MIT Halo mission 
