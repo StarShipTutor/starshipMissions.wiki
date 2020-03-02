@@ -8,6 +8,8 @@ The longest shuttle missions were 15 days, the first generation of Starships sho
 
 So, for example, an unrefueled Starship could do a Hubble telescope servicing mission in 2025, or a 30 day SpaceLab like life sciences mission.
 
+So which of the 100+ shuttle missions should re reprised, improved and reflow?
+
 It is worth noting that a fully functional SLS/Orion could not easily perform any of these missions.
 
 Oh and also, a Starship launch is supposed to be one tenth the cost of a shuttle or SLS launch.
