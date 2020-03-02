@@ -1,4 +1,4 @@
-Updated specifications were provided: when optimized, Starship was expected to mass at 120,000 kg (260,000 lb) empty and be able to initially transport a payload of 100,000 kg (220,000 lb) with an objective of growing that to 150,000 kg (330,000 lb) over time
+Updated specifications were provided: when optimized, Starship was expected to mass at 120,000 kg (260,000 lb) empty and be able to initially transport a payload of 100,000 kg (220,000 lb) with an objective of growing that to 150,000 kg (330,000 lb) over time. Assuming 40% at GEO that would be 40,000 kg payload and fuel available for GEO operations and return.
 
 Musk suggested that an orbital flight might be achieved by the fourth or fifth test prototype in 2020, using a Super Heavy booster in a two-stage-to-orbit launch vehicle configuration,[53][54] and emphasis was placed on
 possible future lunar missions
