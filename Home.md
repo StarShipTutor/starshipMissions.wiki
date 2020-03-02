@@ -11,7 +11,7 @@ Welcome to the starshipmissions- wiki!
 
 * [On Orbit Servicing and Retrofitting](https://github.com/crubble/starshipMissions/wiki/On-Orbit-Servicing-and-Retrofitting)
 
-## Cislunar Study Abroad Missions
+## Cislunar Missions
 
 ### [Semester Abroad Mission](https://github.com/crubble/starshipMissions/wiki/Study-Abroad-Mission)
 
