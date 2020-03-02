@@ -9,7 +9,7 @@ Welcome to the starshipmissions- wiki!
 
 ### GEO Comsat Salvage and Renovation
 
-* fred
+* [On Orbit Servicing and Retrofitting](https://github.com/crubble/starshipMissions/wiki/On-Orbit-Servicing-and-Retrofitting)
 
 ## Cislunar Study Abroad Missions
 
