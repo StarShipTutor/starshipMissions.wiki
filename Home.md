@@ -11,7 +11,7 @@ Welcome to the starshipmissions- wiki!
 
 ## Cislunar Study Abroad Missions
 
-### Semester Abroad
+### [Semester Abroad Mission](https://github.com/crubble/starshipMissions/wiki/Study-Abroad-Mission)
 
 ### MIT Halo mission 
 
