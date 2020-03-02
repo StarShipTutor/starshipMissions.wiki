@@ -1,6 +1,6 @@
 ## ShuttleX2
 
-By 2025, or so, the first operational generation of SpaceX’s Starships should be able to do anything that the Space Shuttle could do but twice as big and anywhere from the Earth to the moon.
+By 2025, or so, the first operational generation of SpaceX’s Starships should be able to do anything that the Space Shuttle could do but twice as big and anywhere from the Earth to GEO.
 
 If the shuttle had a crew of 7, a first generation starship could have 14+.
 The shuttle had a payload of 25 tons to LEO, Starship could carry 100 tons to LEO and 40 tons to GEO.
