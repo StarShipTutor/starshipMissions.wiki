@@ -16,15 +16,15 @@ possible future lunar missions
 
 ## Cislunar Missions
 
-### [Semester Abroad Mission](https://github.com/crubble/starshipMissions/wiki/Study-Abroad-Mission)
+* [Semester Abroad Mission](https://github.com/crubble/starshipMissions/wiki/Study-Abroad-Mission)
 
-### MIT Halo mission 
+* MIT Halo mission 
 
-### Simulated Landing Operations
+* Simulated Landing Operations
 
-### Human Biology Missions
+* Human Biology Missions
 
-### Biosphere and Life Support 
+* Biosphere and Life Support 
 
 ## Orbital and Onboard ISP ( Integrative Service Platform )
 
