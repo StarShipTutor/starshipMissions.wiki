@@ -25,29 +25,29 @@ Starship : Crewspace
 ## 15 week semester
 
 Week 1
-LEO - Orientation
+* LEO - Orientation
 
 Week 2 - 3
-LEO - Earth Science
+* LEO - Earth Science
 
 Week 3 - 4
-Lunar Orbit - Planetary Science
+* Lunar Orbit - Planetary Science
 
 Week 5 - 6
-Deep Space - Space Science
+* Deep Space - Space Science
 
 Week 7 - 8
-LEO - Earth Science
+* LEO - Earth Science
 
 Week 9 - 10
-Lunar Orbit - Planetary Science
+* Lunar Orbit - Planetary Science
 
 Week 11 - 12
-Deep Space - Space Science
+* Deep Space - Space Science
 
 Week 13 - 14
-LEO - Finals
+* LEO - Finals
 
 Week 15
-LEO - Deorientation & Return
+* LEO - Deorientation & Return
 
