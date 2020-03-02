@@ -4,7 +4,9 @@ Musk suggested that an orbital flight might be achieved by the fourth or fifth t
 possible future lunar missions
 
 
-## [Shuttle X 2](https://github.com/crubble/starshipMissions/wiki/ShuttleX2)
+## Shuttle X 2
+
+* [Shuttle X 2](https://github.com/crubble/starshipMissions/wiki/ShuttleX2)
 
 ## Satellite Retrofit and Resupply 
 
