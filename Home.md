@@ -9,6 +9,8 @@ Welcome to the starshipmissions- wiki!
 
 ### GEO Comsat Salvage and Renovation
 
+* fred
+
 ## Cislunar Study Abroad Missions
 
 ### [Semester Abroad Mission](https://github.com/crubble/starshipMissions/wiki/Study-Abroad-Mission)
