@@ -4,7 +4,9 @@ Author : Joseph N. Pelton, joepelton@verizon.net
 https://link.springer.com/referenceworkentry/10.1007%2F978-3-319-23386-4_104
 
 Agreement, (2012), http://www.parabolicarc.com/2012/01/13/mda-terminates-satellite-servicing-agreement-with-intelsat-looks-south-for-business/. Last accessed 31 Jan 2012
+
 China’s 1st Space Docking Mission, Space.com (2011), http://www.space.com/13451-china-space-docking-test-shenzhou-8-german-experiment.html. Last accessed 4 Dec 2015
+
 ConeXpress Orbital Life Extension Vehicle – ESA, (EU & Industry esa bulletin 127 - august 2006), www.esa.int/esapub/…/bul127h_caswell.pdf. Last referenced 4 Dec 2015
 ConeXpress-OLEV (CX-OLEV), Gunter’s Space Page. EU & Industry esa bulletin 127 (2006) (2014), http://space.skyrocket.de/doc_sdat/conexpress-ors.htm. Last referenced 4 Dec 2015
 DEOS, (2013), http://www.research-in-germany.org/en/research-areas-a-z/space-technology/Research-Projects/DEOS.html. Last referenced 4 Dec 2015
