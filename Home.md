@@ -25,7 +25,7 @@ possible future lunar missions
 
 * MIT Halo mission 
 
-* Simulated Landing Operations
+* Simulated and Actual Surface Operations
 
 * Human Biology Missions
 
