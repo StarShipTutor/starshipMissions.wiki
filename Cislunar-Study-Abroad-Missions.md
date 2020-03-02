@@ -4,25 +4,25 @@
 
 Shuttle-like operations with 6 $1 Billion missions per year
 
-* Life Science - Mission Specialists 7 : 3 Pi’s, 4 Students
-* Earth Science - Mission Specialists 7 : 3 Pi’s, 4 Students
-* Planetary Science - Mission Specialists 7 : 3 Pi’s, 4 Students
-* Space Science - Mission Specialists 7 : 3 Pi’s, 4 Students
-* Starship Science - Crew 14 : Astronauts 7 + MS 7 : 3 Pi’s, 4 Students
+* **Life Science** - Mission Specialists 7 : 3 Pi’s, 4 Students
+* **Earth Science** - Mission Specialists 7 : 3 Pi’s, 4 Students
+* **Planetary Science** - Mission Specialists 7 : 3 Pi’s, 4 Students
+* **Space Science** - Mission Specialists 7 : 3 Pi’s, 4 Students
+* **Starship Science** - Crew 14 : Astronauts 7 + MS 7 : 3 Pi’s, 4 Students
 
 Starship : Phasespace 
 Starship : Cyberspace
 Starship : Biospace 
 Starship : Crewspace 
 
-Total Crew Complement - 42
+## Total Crew Complement - 42
 
-Astronauts - 7
-Mission Specialists - 35
-Pi’s - 15
-Students - 20
+* Astronauts - 7
+* Mission Specialists - 35
+* Pi’s - 15
+* Students - 20
 
-15 week semester
+## 15 week semester
 
 Week 1
 LEO - Orientation
