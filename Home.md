@@ -6,7 +6,7 @@ possible future lunar missions
 ## Terrestrial Opperations
 
 * South Pole Station Winter Supply
-* Antarctic Planetary Proving Ground
+* Antarctic Interplanetary Proving Ground
 
 ## LEO Opperations - ShuttleX2
 
