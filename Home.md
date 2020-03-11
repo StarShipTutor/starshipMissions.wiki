@@ -3,10 +3,11 @@ Starship is expected to mass at 120,000 kg (260,000 lb) empty and be able to ini
 Musk suggested that an orbital flight might be achieved by the fourth or fifth test prototype in 2020, using a Super Heavy booster in a two-stage-to-orbit launch vehicle configuration,[53][54] and emphasis was placed on
 possible future lunar missions
 
-## Terrestrial Opperations
+## Semester Abroad Mission
 
-* South Pole Station Winter Supply
-* Antarctic Interplanetary Proving Ground
+* South Pole Proving Grounds - [Page]()
+* 30 Days in LEO - [Page]()
+* 90 - 180 Days in Cislunar Space - [Page](https://github.com/crubble/starshipMissions/wiki/Study-Abroad-Mission)
 
 ## LEO Opperations - ShuttleX2
 
@@ -26,8 +27,6 @@ possible future lunar missions
 * [On Orbit Servicing and Retrofitting](https://github.com/crubble/starshipMissions/wiki/On-Orbit-Servicing-and-Retrofitting)
 
 ## Cislunar Missions
-
-* [Semester Abroad Mission](https://github.com/crubble/starshipMissions/wiki/Study-Abroad-Mission)
 
 * MIT Halo mission 
 
