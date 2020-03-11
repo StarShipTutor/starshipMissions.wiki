@@ -3,7 +3,7 @@ Starship is expected to mass at 120,000 kg (260,000 lb) empty and be able to ini
 Musk suggested that an orbital flight might be achieved by the fourth or fifth test prototype in 2020, using a Super Heavy booster in a two-stage-to-orbit launch vehicle configuration,[53][54] and emphasis was placed on
 possible future lunar missions
 
-## Semester Abroad Mission
+## Semester Abroad Missions
 
 * 2022 - South Pole Proving Grounds - [Page]()
 * 2023 - 30 Days in LEO - [Page]()
