@@ -5,9 +5,9 @@ ISP's would be integral to a Starship as well as stand alone space platforms at 
 
 ## A Lunar Gateway ISP a Solar System Forward Architecture
 
-CAST ( Compact Autonomous Subsystem Technologies )
+**CAST** ( Compact Autonomous Subsystem Technologies )
 
-ISP ( Integrative Service Platform )
+**ISP** ( Integrative Service Platform )
 
 The ISP augments or provides these services to CAST components:
 
