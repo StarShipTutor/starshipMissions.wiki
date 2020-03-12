@@ -19,7 +19,7 @@ The ISP augments or provides these services to CAST components:
 6. Power
 7. Resupply 
 
-These services can be provided by cables, narrowcast beams and an omnidirectional DTN WiFi network on the platform and throughout near by space.
+These services can be provided by cables, narrowcast beams and an omnidirectional DTN WiFi network on the platform and throughout nearby space.
 
 An ISP will reduce the cost, size, power, complexity and development time requirements for CAST components, while increasing the capability and reliability of CAST systems deployed throughout the operational space of the ISP.
 
