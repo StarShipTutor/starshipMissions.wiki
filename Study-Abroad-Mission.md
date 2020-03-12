@@ -10,10 +10,12 @@ Shuttle-like operations with 6 $1 Billion missions per year
 * **Space Science** - Mission Specialists 7 : 3 Pi’s, 4 Students
 * **Starship Science** - Crew 14 : Astronauts 7 + MS 7 : 3 Pi’s, 4 Students
 
-Starship : Phasespace 
-Starship : Cyberspace
-Starship : Biospace 
-Starship : Crewspace 
+## Starship
+
+* Phase space 
+* Cyberspace
+* Biospace 
+* Crewspace 
 
 ## Total Crew Complement - 42
 
