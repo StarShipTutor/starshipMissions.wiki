@@ -33,13 +33,6 @@ We need to explore and develop these themes :
 4. ISP impact on mission design and mission management.
 5. ISPs as a component of the Lunar Gateway, Starship, Blue Origin and SLS / Orion test programs and operational transportation systems.
 6. The Lunar Gateway ISP as a solar system forward architecture to accelerate solar system exploration and settlement.
-7. CDL’s role as a rapid development and deployment support team for CAST components in cislunar space and throughout the solar system.
-
-CDL needs to attract and support the most influential CAST developers who will utilize the Lunar Gateway supply chain and the Starship test program for rapid deployment of solar system forward, cutting edge technologies.
-
-CDL needs to develop a relationship with the Gateway as a funding source to develop CDL resources and capabilities to develop and test the ISP architecture and CAST components to be tested and deployed on the Gateway and with the Starship test program for smallSats and CubeSats to utilize throughout cislunar space.
-
-https://www.nasa.gov/sites/default/files/atoms/files/cislunar-update-gerstenmaier-crusan-v5a.pdf
 
 ——-
 
