@@ -5,9 +5,9 @@ possible future lunar missions
 
 ## Semester Abroad Missions
 
-* 2022 - South Pole Proving Grounds - [Page]()
-* 2023 - 30 Days in LEO - [Page]()
-* 2025 - 90 - 180 Days in Cislunar Space - [Page](https://github.com/crubble/starshipMissions/wiki/Study-Abroad-Mission)
+* 2022 - [Terra South Pole Proving Grounds](https://github.com/crubble/starshipMissions/wiki/Terra-South-Pole-Proving-Grounds)
+* 2023 - [30 Days in LEO]()
+* 2025 - ]90 - 180 Days in Cislunar SpacePage](https://github.com/crubble/starshipMissions/wiki/Study-Abroad-Mission)
 
 ## LEO Opperations - ShuttleX2
 
