@@ -2,7 +2,7 @@
 
 ## Antarctica - [Wikipedia](https://en.wikipedia.org/wiki/Antarctica)
 
-* Antarctica - [Antarctica is Melting Like Never Before](https://cleantechnica.com/2020/05/01/antarctica-is-melting-like-never-before/)
+**Antarctica** - [Antarctica is Melting Like Never Before](https://cleantechnica.com/2020/05/01/antarctica-is-melting-like-never-before/)
 
 In the coming decades Antartica is going to be one of the most critical terrestrial environments to study.
 
