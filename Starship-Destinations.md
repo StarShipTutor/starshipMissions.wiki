@@ -1,4 +1,4 @@
-## [Starship Destinations](https://github.com/crubble/starshipMissions/wiki/Starship-Destinations)
+## Starship Destinations
 
 * [Starship at Terra](https://github.com/crubble/starshipMissions/wiki/Starship-at-Terra)
 * [Starship at Luna](https://github.com/crubble/starshipMissions/wiki/Starship-at-Luna)
