@@ -7,6 +7,7 @@ possible future lunar missions
 
 * 2022 - [Terra South Pole Proving Grounds](https://github.com/crubble/starshipMissions/wiki/Terra-South-Pole-Proving-Grounds)
 * 2023 - [30 Days in LEO]()
+* 2024 - [Artemis Lunar Demonstration]()
 * 2025 - [90 - 180 Days in Cislunar SpacePage](https://github.com/crubble/starshipMissions/wiki/Study-Abroad-Mission)
 
 ## LEO Opperations - ShuttleX2
