@@ -27,7 +27,7 @@ Supplies can be shipped by plane, boat or Starship to the island year round and 
 
 * Western cost of France near Brest
 
-This site allows for retrograde access to the Americas, Asia and Antartica, with good road and rail communications with Paris and from there all of Europe.
+This site allows for over water, retrograde access to the Americas, Asia and Antartica, with good road and rail communications with Paris and from there all of Europe.
 
 ## Asian Launch Sites
 
