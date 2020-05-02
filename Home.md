@@ -1,4 +1,4 @@
-The [Startship Missions](https://github.com/crubble/starshipMissions/wiki) site will catalog ideas and plans for possible Starship missions throughout the solar system.
+The [Startship Missions](https://github.com/crubble/starshipMissions/wiki) site will catalog ideas and plans for possible Starship missions throughout the solar system. Some my be far in the future, some may never fly.
 
 [The Starship Decade](https://github.com/crubble/StarshipDecade/wiki) site will chronicle the actual tests and missions and my prognostications about the first Starship Decade. The [Starship Manifest](https://github.com/crubble/starshipMissions/wiki/Starship-Manifest) page lists actual and proposed customers and missions.
 
