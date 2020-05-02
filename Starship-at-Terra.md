@@ -33,7 +33,7 @@ This site allows for over water, retrograde access to the Americas, Asia and Ant
 
 * South Korea
 
-This is a politically stable, wester friendly high tech economy that can pull easily from Japan, China and the rest of Asia.
+This is a politically stable, western friendly high tech economy that can pull easily from Japan, China and the rest of Asia.
 
 The souther trajectory would provide over water access to Antartica and the souther hemisphere. Once it is deemed safe and politically acceptable to fly over Japan and/or China the norther hemisphere becomes accessible as well.
 
