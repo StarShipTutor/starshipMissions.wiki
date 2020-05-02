@@ -4,7 +4,7 @@
 
 [Antarctica is Melting Like Never Before](https://cleantechnica.com/2020/05/01/antarctica-is-melting-like-never-before/)
 
-In the coming decades Antartica is going to be one of the most critical terrestrial environments to study.
+In the coming decades Antartica is going to be one of the most critical terrestrial environments to study. The ability to rapidly establish a base and supply it though out the year will be invaluable.
 
 With Starship, SpaceX can develop the technology to land, set up a base and resupply it thought out the summer and winter at any location in Antartica.
 
