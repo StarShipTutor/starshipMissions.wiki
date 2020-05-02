@@ -1,3 +1,5 @@
+[The Starship Decade](https://github.com/crubble/StarshipDecade/wiki) will chronicle the actual tests and missions and my prognostications about the first Starship Decade. The [Starship Manifest](https://github.com/crubble/starshipMissions/wiki/Starship-Manifest) page lists actual and proposed customers and missions.
+
 Starship is expected to mass 120,000 kg empty and be able to initially transport a payload of 100,000 kg with an objective of growing that to 150,000 kg over time. Assuming 40% of the LEO payload could be relived to GEO that would be 40,000 kg payload or fuel available for GEO operations and return, without refueling.
 
 Elon Musk has suggested that an orbital flight might be achieved in 2020, using a Super Heavy booster in a two-stage-to-orbit launch vehicle configuration,[53][54] and emphasis was placed on
