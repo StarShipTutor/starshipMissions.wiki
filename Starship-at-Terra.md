@@ -35,6 +35,6 @@ This site allows for over water, retrograde access to the Americas, Asia and Ant
 
 This is a politically stable, western friendly high tech economy that can pull easily from Japan, China and the rest of Asia.
 
-The souther trajectory would provide over water access to Antartica and the souther hemisphere. Once it is deemed safe and politically acceptable to fly over Japan and/or China the norther hemisphere becomes accessible as well.
+A southern location with southern trajectory would provide over water access to Antartica and the southern hemisphere. Once it is deemed safe and politically acceptable to fly over Japan and/or China the northern hemisphere becomes accessible as well.
 
 
