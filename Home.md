@@ -1,6 +1,6 @@
 This site, **Startship Missions**, will catalog ideas and plans for possible Starship missions throughout the solar system. Some may be far in the future, some may never fly. Many will be built and flown in just the next few years.
 
-[The Starship Decade](https://github.com/crubble/StarshipDecade/wiki) site will chronicle the actual tests and missions and my prognostications about the first Starship Decade. The [Starship Manifest](https://github.com/crubble/starshipMissions/wiki/Starship-Manifest) page lists actual and proposed customers and missions.
+[The Starship Decade](https://github.com/crubble/StarshipDecade/wiki) site will chronicle the actual tests and missions as they unfold as well as my prognostications about the first Starship Decade. The [Starship Manifest](https://github.com/crubble/starshipMissions/wiki/Starship-Manifest) page lists actual and proposed customers and missions.
 
 Elon Musk has suggested that an orbital flight might be achieved in 2020, using the Super Heavy booster in a two-stage-to-orbit launch vehicle configuration.
 
