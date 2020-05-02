@@ -10,7 +10,7 @@ Starship is expected to mass 120,000 kg empty and be able to initially transport
 
 * 2022 - [Terra South Pole Proving Grounds](https://github.com/crubble/starshipMissions/wiki/Terra-South-Pole-Proving-Grounds)
 * 2024 - [Artemis Lunar Demonstration]()
-* 2025 - [90 - 180 Days in Cislunar SpacePage](https://github.com/crubble/starshipMissions/wiki/Study-Abroad-Mission)
+* 2025 - [90 - 180 Days in Cislunar SpacePage ( Crewed )](https://github.com/crubble/starshipMissions/wiki/Study-Abroad-Mission)
 
 ## LEO Opperations - ShuttleX2
 
