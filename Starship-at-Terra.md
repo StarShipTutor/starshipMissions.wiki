@@ -10,7 +10,7 @@ With Starship, SpaceX can develop the technology to land, set up a base and resu
 
 BTW, this will be an excellent way to develop the same capabilities for Luna and Mars, because if SpaceX can't operate in the antarctic winter, it won't be able to operate on the Moon or Mars either. 
 
-## ]Falkland Islands](https://en.wikipedia.org/wiki/Falkland_Islands) Supply Base 
+## [Falkland Islands](https://en.wikipedia.org/wiki/Falkland_Islands) Supply Base 
 
 The Falklands provide an excellent location for a supply base for all of Antartica.
 Supplies can be shipped by plane, boat or Starship to the island year round and staged for the actual supply missions to Antartica destinations.
