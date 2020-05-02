@@ -6,6 +6,15 @@ Elon Musk has suggested that an orbital flight might be achieved in 2020, using 
 
 Starship is expected to mass 120,000 kg empty and be able to initially transport a payload of 100,000 kg to LEO with an objective of growing that to 150,000 kg over time. Assuming 40% of the LEO payload could be delivered to GEO that would be 40,000 kg payload or fuel available for GEO operations and return, without refueling.
 
+## [Starship Destinations](https://github.com/crubble/starshipMissions/wiki/Starship-Destinations)
+
+* Terra
+* Luna
+* Mars
+* Asteroids
+* Jupiter
+* Saturn
+
 ## Semester Abroad Missions
 
 * 2022 - [Terra South Pole Proving Grounds](https://github.com/crubble/starshipMissions/wiki/Terra-South-Pole-Proving-Grounds)
