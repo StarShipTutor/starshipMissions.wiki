@@ -1,4 +1,4 @@
 ## Starship at Jupiter
 
-* [Calisto](https://github.com/crubble/starshipMissions/wiki/Starship-at-Calisto)
+* [Callisto](https://github.com/crubble/starshipMissions/wiki/Starship-at-Callisto)
 * [Europa](https://github.com/crubble/starshipMissions/wiki/Starship-at-Europa)
