@@ -12,3 +12,5 @@
 This mission will need to be run 10's if not 100's of times on the Earth in the coming decades to monitor global climate change and practice for extraterrestrial mission.
 
 ## Ice Sample Return
+
+* More details to come
