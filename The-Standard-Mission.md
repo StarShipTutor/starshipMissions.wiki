@@ -9,6 +9,6 @@
 * Prepare samples for biosafe transport to long term sample facility 
 * If samples are extraterrestrial the long term sample facility will be the Lunar Gateway Station
 
-This mission will need to be run 10's if not 100's of time on the Earth to monitor global climate change and practice for extraterrestrial mission.
+This mission will need to be run 10's if not 100's of times on the Earth in the coming decades to monitor global climate change and practice for extraterrestrial mission.
 
 
