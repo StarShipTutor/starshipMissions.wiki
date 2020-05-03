@@ -6,7 +6,7 @@ Furthermore, the initial business model for Starship will be for uncrewed delive
 
 This trust will be earned ( or lost ) with the success ( or failure ) of the Falcon Heavy.
 
-## US Air force Missions 
+## US Air Force Missions 
 
 * AFSPC - 44 - Date : Q3 2020
 * AFSPC - 52 - Date : Q1 2021
