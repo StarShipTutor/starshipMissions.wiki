@@ -1,3 +1,5 @@
+As launch systems, Falcon Heavy and Starship are comparably complex. A very large number of engines executing a complex, dynamic thrust profile and multiple staging and fly back of initial stages. This suggests that Falcon Heavy is the cannery in the coal mine for Starship : If SpaceX can reliably launch Falcon Heavies then building and flying the Starship as a LEO launch system will not be fundamentally more complex.
+
 ## US Air force Missions 
 
 * AFSPC - 44 - Date : Q3 2020
