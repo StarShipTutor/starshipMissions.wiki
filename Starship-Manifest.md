@@ -1,4 +1,6 @@
-The [Wikipedia](https://en.wikipedia.org/wiki/List_of_Starship_flights) List of all planned flights.
+The [Wikipedia](https://en.wikipedia.org/wiki/List_of_Starship_flights) List of all planned flights. At present the Wikipedia list, and SpaceX's plans are very notional. 
+
+We will try to keep this list and they projected progress outlined on [The Starship Decade](https://github.com/crubble/StarshipDecade/wiki) site more grounded in what is likely to happen.
 
 ## Manifested Comercial Missions
 
