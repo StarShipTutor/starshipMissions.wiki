@@ -4,7 +4,7 @@ If Falcon Heavy encounters problems, delays, failures or cost overruns, that wil
 
 Furthermore, the initial business model for Starship will be for uncrewed delivery of payloads to LEO and GEO. The customer base for this service will grow naturally from the Falcon customers as they come to trust that Starship can be flown as reliably as the Falcon platform and at the much lower costs promised by SpaceX.
 
-This trust will be earned with the success or failure of the Falcon Heavy.
+This trust will be earned ( or lost ) with the success ( or failure ) of the Falcon Heavy.
 
 ## US Air force Missions 
 
