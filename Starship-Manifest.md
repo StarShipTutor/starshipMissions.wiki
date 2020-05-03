@@ -4,7 +4,7 @@ At present the Wikipedia list, and SpaceX's plans are very notional.
 
 We will try to keep this list and the projected progress outlined on [The Starship Decade](https://github.com/crubble/StarshipDecade/wiki) site more grounded in what is likely to happen.
 
-## Manifested Comercial Missions
+## Manifested Missions
 
 ## 2023
 
