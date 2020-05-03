@@ -10,4 +10,4 @@ We will try to keep this list and the projected progress outlined on [The Starsh
 
 ## 2024
 
-* Artemis Demonstration Mission
+* Artemis Demonstration Mission ( [NASA announcement](https://www.nasa.gov/feature/nasa-selects-blue-origin-dynetics-spacex-for-artemis-human-landers) ) 
