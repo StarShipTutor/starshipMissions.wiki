@@ -9,6 +9,7 @@ Starship is expected to mass 120,000 kg empty and be able to initially transport
 ## [Starship Destinations](https://github.com/crubble/starshipMissions/wiki/Starship-Destinations)
 
 * [The Standard Mission](https://github.com/crubble/starshipMissions/wiki/The-Standard-Mission) - [Ice Sample Return](https://github.com/crubble/starshipMissions/wiki/Ice-Sample-Return)
+* [Landing Zone Operations](https://github.com/crubble/starshipMissions/wiki/Landing-Zone-Operations)
 
 * [Terra](https://github.com/crubble/starshipMissions/wiki/Starship-at-Terra)
 * [Luna](https://github.com/crubble/starshipMissions/wiki/Starship-at-Luna)
