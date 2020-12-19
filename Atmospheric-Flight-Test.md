@@ -1,0 +1,28 @@
+# Starship Atmospheric Flight Test
+
+1. Launch & landing ( subsonic Mach < 0.8 )
+2. Launch & landing ( transonic Mach 0.8 - 1.2 )
+3. Supersonic Flight ( Mach 1 - 5 )
+4. Hypersonic / Orbital reentry ( Mach  10 - 25 )
+5. Aero breaking / Aero capture ( Cislunar energies )
+6. Aero breaking / Aero capture ( Deep Space energies )
+
+This flight test program will take a decade and hundreds of flights to achieve the airplane like reliability required for NASA ( crew )  /  FAA  ( passenger ) rating.
+
+To be sure there will be private crews and test pilot  / astronauts that will accept much higher risk but it will be a long time before you send 100 college students on a semester abroad in Cislunar space.
+
+However, there is a very clever way to start using Starship to fly crew and cargo to ISS in much less than a decade.
+
+First you need to certify a fully automated Cargo Starship to deliver crews safely to low Earth orbit, no promises about how safe it is to land or perform long duration space operations.
+
+Then, the cargo you launch is one crew Dragon capsule and three cargo Dragon capsules.
+
+The Starship will simply release these four capsules in the vicinity of ISS. Each capsule will be independently responsible for it’s rendezvous and docking and subsequent undocking and reentry. 
+
+These systems and operations are already certified and in commercial use today.
+
+Then if the automated cargo starship has a hard landing or even crashes occasionally, it will not impact crew safety or customer satisfaction.
+
+This program can begin almost immediately with Starship delivering 2 or 3 cargo Dragons in one Starship launch at a lower cost than using one Falcon per Dragon.
+
+Then using the cargo experience to develop the crewed capability, just as Dragon has already done with Falcon as the launch system.
