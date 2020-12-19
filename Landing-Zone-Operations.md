@@ -1,9 +1,9 @@
 Landing Zone Operations Test Phase 
 
-- LZ survey & selection
-- LZ preparation ( LZ 0, LZ 1 & LZ 2 )
-- LZ operations 
-- LZ settlement 
+1. LZ survey & selection
+1. LZ preparation ( LZ 0, LZ 1 & LZ 2 )
+1. LZ operations 
+1. LZ settlement 
 
 First you will run this program at one or more locations in Antarctica where the abort / rescue time is hours to days.
 
