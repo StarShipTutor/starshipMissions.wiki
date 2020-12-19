@@ -1,7 +1,7 @@
 # Starship Atmospheric Flight Test
 
 1. Launch & landing ( subsonic Mach < 0.8 )
-2. Launch & landing ( transonic Mach 0.8 - 1.2 )
+1. Launch & landing ( transonic Mach 0.8 - 1.2 )
 3. Supersonic Flight ( Mach 1 - 5 )
 4. Hypersonic / Orbital reentry ( Mach  10 - 25 )
 5. Aero breaking / Aero capture ( Cislunar energies )
