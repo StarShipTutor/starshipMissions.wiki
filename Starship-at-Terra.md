@@ -20,7 +20,7 @@ Supplies can be shipped by plane, boat or Starship to the island year round and 
 ## US Launch Sites
 
 * Boca Chica, Texas
-* Mojave, California
+* Vandenberge or Mojave, California
 * KSC, Florida
 
 ## European Launch Sites
