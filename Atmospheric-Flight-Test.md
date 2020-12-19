@@ -2,10 +2,10 @@
 
 1. Launch & landing ( subsonic Mach < 0.8 )
 1. Launch & landing ( transonic Mach 0.8 - 1.2 )
-3. Supersonic Flight ( Mach 1 - 5 )
-4. Hypersonic / Orbital reentry ( Mach  10 - 25 )
-5. Aero breaking / Aero capture ( Cislunar energies )
-6. Aero breaking / Aero capture ( Deep Space energies )
+1. Supersonic Flight ( Mach 1 - 5 )
+1. Hypersonic / Orbital reentry ( Mach  10 - 25 )
+1. Aero breaking / Aero capture ( Cislunar energies )
+1. Aero breaking / Aero capture ( Deep Space energies )
 
 This flight test program will take a decade and hundreds of flights to achieve the airplane like reliability required for NASA ( crew )  /  FAA  ( passenger ) rating.
 
