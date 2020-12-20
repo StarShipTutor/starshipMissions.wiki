@@ -1,5 +1,6 @@
 This is the redirect page for : **starshipMissions.co** & **lunarInitiatves.com**
 ( see also **starshipTutor.com** )
+
 This site, **Starship Missions**, will catalog ideas and plans for possible Starship missions throughout the solar system. Some may be far in the future, some may never fly, many will be built and flown in just the next few years. ( [Apology for typos]( https://github.com/crubble/starshipMissions/wiki/Apology-for-typos) )
 
 [The Starship Decade](https://github.com/crubble/StarshipDecade/wiki) site will chronicle the actual tests and missions as they unfold as well as my prognostications about the first Starship Decade. The [Starship Manifest](https://github.com/crubble/starshipMissions/wiki/Starship-Manifest) page lists actual and proposed customers and missions for Starship.
