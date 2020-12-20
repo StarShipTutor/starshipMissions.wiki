@@ -7,6 +7,24 @@
 1. Aero breaking / Aero capture ( Cislunar energies )
 1. Aero breaking / Aero capture ( Deep Space energies )
 
+# Interplanetary Atmospheric Operations
+
+1. Aerobraking
+1. Aerocapture
+1. EDL ( Entry, Decent & Landing )
+
+# 21st Century Interplanetary TPS ( Thermal Protection System )
+
+1. Suborbital TPS ( Mach < 5 )
+1. Orbital TPS ( Mach < 25 )
+1. Cislunar TPS ( Mach ? )
+1. Interplanetary TPS ( Mach ? )
+
+
+***
+
+
+
 This flight test program will take a decade and hundreds of flights to achieve the airplane like reliability required for NASA ( crew )  /  FAA  ( passenger ) rating.
 
 To be sure there will be private crews and test pilot  / astronauts that will accept much higher risk but it will be a long time before you send 100 college students on a semester abroad in Cislunar space.
