@@ -4,7 +4,7 @@ This site, **Starship Missions**, will catalog ideas and plans for possible Star
 
 Starship is expected to mass 120,000 kg empty and be able to initially transport a payload of 100,000 kg to LEO with an objective of growing that to 150,000 kg over time. Assuming 40% of the LEO payload could be delivered to GEO that would be 40,000 kg payload or fuel available for GEO operations and return, without refueling.
 
-## [Starship Operations](https://github.com/crubble/starshipMissions/wiki/Starship-Destinations)
+## [Starship Operations](https://github.com/crubble/starshipMissions/wiki/Starship-Operations)
 
 * [Atmospheric Flight Test](https://github.com/StarShipTutor/starshipMissions/wiki/Atmospheric-Flight-Test)
 * [Landing Zone Operations](https://github.com/crubble/starshipMissions/wiki/Landing-Zone-Operations)
