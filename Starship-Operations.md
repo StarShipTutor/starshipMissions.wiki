@@ -1,4 +1,4 @@
-## [Starship Operations](https://github.com/crubble/starshipMissions/wiki/Starship-Operations)
+## Starship Operations
 
 * [Atmospheric Flight Test](https://github.com/StarShipTutor/starshipMissions/wiki/Atmospheric-Flight-Test)
 * [Landing Zone Operations](https://github.com/crubble/starshipMissions/wiki/Landing-Zone-Operations)
