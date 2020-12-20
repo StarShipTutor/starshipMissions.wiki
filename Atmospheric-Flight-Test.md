@@ -1,4 +1,4 @@
-# Starship Atmospheric Flight Test
+## Starship Atmospheric Flight Test
 
 1. Launch & landing ( subsonic Mach < 0.8 )
 1. Launch & landing ( transonic Mach 0.8 - 1.2 )
@@ -7,13 +7,13 @@
 1. Aero breaking / Aero capture ( Cislunar energies )
 1. Aero breaking / Aero capture ( Deep Space energies )
 
-# Interplanetary Atmospheric Operations
+## Interplanetary Atmospheric Operations
 
 1. Aerobraking
 1. Aerocapture
 1. EDL ( Entry, Decent & Landing )
 
-# 21st Century Interplanetary TPS ( Thermal Protection System )
+## 21st Century Interplanetary TPS ( Thermal Protection System )
 
 1. Suborbital TPS ( Mach < 5 )
 1. Orbital TPS ( Mach < 25 )
