@@ -9,4 +9,4 @@ First you will run this program at one or more locations in Antarctica where the
 
 Then you will run this program ( in parallel with a few years delay ) at one or more locations on the Moon where the abort / rescue time is days to weeks.
 
- Then you will run this program ( in parallel with a few years delay ) at one or more locations on the Mars where the abort / rescue time is months to years.
+ Then you will run this program ( in parallel with a few years delay ) at one or more locations on Mars where the abort / rescue time is months to years.
