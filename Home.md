@@ -18,6 +18,7 @@ Starship is expected to mass 120,000 kg empty and be able to initially transport
 ## [Starship Destinations](https://github.com/crubble/starshipMissions/wiki/Starship-Destinations)
 
 * [Terra](https://github.com/crubble/starshipMissions/wiki/Starship-at-Terra)
+* * fred
 * [Luna](https://github.com/crubble/starshipMissions/wiki/Starship-at-Luna)
 * [Cislunar Space](https://github.com/crubble/starshipMissions/wiki/Starship-in-Cislunar-Space)
 * [Mars](https://github.com/crubble/starshipMissions/wiki/Starship-at-Mars)
