@@ -7,6 +7,17 @@
 1. Aero breaking / Aero capture ( Cislunar energies )
 1. Aero breaking / Aero capture ( Deep Space energies )
 
+The historical examples of flight programs like this are : 
+
+1. Bell X1
+1. X15
+1. SR 71
+1. Space Shuttle
+
+It is important to remember that non of these systems provided the routine reliable reusability envisioned for Starship.
+
+The Starship has much uncharted territory to cover with many more successes and failures over many years before it can deliver on the missions Elon has set for it.
+
 ## Interplanetary Atmospheric Operations
 
 1. Aerobraking
