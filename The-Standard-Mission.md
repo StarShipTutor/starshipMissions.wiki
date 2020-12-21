@@ -16,5 +16,6 @@ This mission will need to be run at many locations and many times on Earth in th
 
 As starship opens up access, first to Luna then to Mars, then to Ceres and finally the icy moons of Jupiter and Saturn, this will be the first sequence of events that must occur before setting up longer duration exploration or settlement operations.
 
+So, thinking of this as the "Standard Mission" that will be repeated 100's of times throughout the solar system to study biology and climate in coming decades, should be a useful framework to attract support, collaboration and funding for rapid success as soon as possible.
 
 
