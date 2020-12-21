@@ -1,0 +1,12 @@
+## Antarctic Resupply
+
+In the summer the South Pole Station has a population of 4,000.
+In the winter the South Pole Station experiences Mars like temperatures of -76 F (- 60 C).
+This means that aircraft cannot operate in the winter, the station cannot be resupplied and the population drops to 1,000 hardy soles who are trapped there for the entire winter. This means that there are facilities for 3,000 scientists and engineers that go unused every winter.
+
+Starship is the only vehicle that can resupply the South Pole Station in winter.
+
+This creates two opportunities : 
+
+1. SpaceX can instantly house 100's of engineers to support Mars analog tests during the winter
+1. There is a population of 4,000 scientists and engineers backed by universities and governments who would be interested in buying Starship supply services as soon as they become available.
