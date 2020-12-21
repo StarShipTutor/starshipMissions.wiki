@@ -12,7 +12,7 @@
 * Prepare samples for biosafe transport to long term sample facility
 * If samples are extraterrestrial the long term sample facility will be the Lunar Gateway Station
 
-This mission will need to be run at many locations and many times on the Earth in the coming decades to monitor global climate change and practice for extraterrestrial missions.
+This mission will need to be run at many locations and many times on Earth in the coming decades to monitor global climate change and practice for extraterrestrial missions.
 
 As starship opens up access, first to Luna then to Mars, then Ceres and finally the icy moons of Jupiter and Saturn, this will be the first sequence of events that must occur before seeing up longer duration exploration or settlement operations.
 
