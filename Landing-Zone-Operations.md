@@ -1,6 +1,6 @@
 # Landing Zone Operations
 
-1. LZ survey & selection
+1. LZ selection & survey
 1. LZ preparation ( LZ 0, LZ 1 & LZ 2 )
 1. LZ operations 
 1. LZ settlement 
