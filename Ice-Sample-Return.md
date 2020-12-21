@@ -1,16 +1,12 @@
-## The Standard Mission
-
-* Land a Starship on an ice sheet ( anywhere in the solar system )
-* Set up a base for 30 - 90 day operations
-* Survey local terrain ( with semiautomated rover fleet ) for potential sample sites
-* Collect ice cores of several meters depth
-* Collect ice and water samples from several kilometers depth
-* Study samples in real time on site
-* Prepare samples for biosafe transport to long term sample facility 
-* If samples are extraterrestrial the long term sample facility will be the Lunar Gateway Station
-
-This mission will need to be run 10's if not 100's of times on the Earth in the coming decades to monitor global climate change and practice for extraterrestrial mission.
-
 ## Ice Sample Return
 
-* More details to come
+See the notes for [The Standard Mission](https://github.com/StarshipTutor/starshipMissions/wiki/The-Standard-Mission) to understand the process for getting to the ice sheet for sampling anywhere in the solar system.
+
+This section will focus on : 
+
+* Collecting ice cores, anywhere in the solar system
+* Collecting water samples from beneath kilometers of ice, anywhere in the solar system
+* Biosafe handling of samples on site
+* Long duration, cryogenic, Biosafe storage and analysis of extraterrestrial samples at a secure lab in Lunar orbit or the Lunar surface
+
+The need for a remote Lunar sample storage and analysis facility is that, while it is almost certainly an over abundance of caution, it will be many decades before we know enough about extraterrestrial biology before any samples can be allowed to interact the the terrestrial biosphere. It is important to remember that the biohazard will be increasing, not decreasing in the early decades of exploration and missions explore ever more likely reservoirs of life in the subsurface waters of Mars and the icy moons.
