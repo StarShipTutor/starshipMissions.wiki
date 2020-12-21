@@ -10,6 +10,6 @@ Starship is the only vehicle that can resupply the South Pole Station in winter.
 This creates two opportunities : 
 
 1. SpaceX can instantly house 100's of engineers to support Mars analog testing of hardware and operations during the winter at South Pole Station.
-1. There is a population of 4,000 scientists and engineers, backed by universities and governments, who would be interested in buying Starship supply services as soon as they become available.
+1. There is a population of 4,000 scientists and engineers, backed by universities and governments, that may be interested in buying Starship supply services as soon as they become available if it allows them to operate at any time of the year.
 
 There is no other company on Earth and no transportation system other than Starship that could take advantage of either opportunity.
