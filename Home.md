@@ -13,7 +13,7 @@ Starship is expected to mass 120,000 kg empty and be able to initially transport
 * [Atmospheric Flight Test](https://github.com/StarshipTutor/starshipMissions/wiki/Atmospheric-Flight-Test)
 * [Landing Zone Operations](https://github.com/StarshipTutor/starshipMissions/wiki/Landing-Zone-Operations)
 * [The Standard Mission](https://github.com/StarshipTutor/starshipMissions/wiki/The-Standard-Mission) - [Ice Sample Return](https://github.com/crubble/starshipMissions/wiki/Ice-Sample-Return)
-* [Long Duration Habitats - Ice Caves](https://github.com/StarshipTutor/starshipMissions/Long-Duration-Habitats)
+* [Long Duration Habitats - Ice Caves](https://github.com/StarshipTutor/starshipMissions/wiki/Long-Duration-Habitats)
 
 ## [Starship Destinations](https://github.com/StarshipTutor/starshipMissions/wiki/Starship-Destinations)
 
