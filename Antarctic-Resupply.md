@@ -1,4 +1,4 @@
-## Antarctic Resupply
+## Antarctic Resupply - The Opportunity 
 
 In the summer the South Pole Station has a population of 4,000, mostly scientists and engineers.
 
@@ -15,4 +15,12 @@ This creates two opportunities :
 There is no other company on Earth and no transportation system other than Starship that could take advantage of either opportunity. Similarly, there is no other destination in the solar system that comes with the ready supply of facilities and customers that would be willing and able to utilize a rocket based transportation system as soon as it becomes available.
 
 It is also critical for spaceX to tackle this challenge since if Starship cannot build a landing zone and provide resupply services to the Terran South Pole in winter it will not likely be able to perform similar operations on Luna or Mars.
+
+## Antarctic Resupply - Launch Operations
+
+### Southern Launch Sites
+
+
+### Northern Launch Sites
+
 
