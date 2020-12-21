@@ -8,7 +8,7 @@ In this section I will make three assumptions :
 
 1) On Mars the early settlements will be mining water for oxygen and studying the ice for clues about biology and climate. On Ceres and the icy moons there is no other choice.
 
-2) Long duration settlement will need to be under several meters to protect from the radiation of deep space. On Luna there will not likely be any ice sheets so habitats will be buried under several meters of loose regolith to provide thermal, meteorite and radiation protection. On Mars, the first settlements will most likely be on ice sheets and it is my guess that it will be easier to create and ice cave than to excavate rock.
+2) Long duration settlement will need to be under several meters to protect from the radiation of deep space. On Luna there will not likely be any ice sheets so habitats will be buried under several meters of loose regolith to provide thermal, meteorite and radiation protection. On Mars, the first settlements will most likely be on ice sheets and it is my guess that it will be easier to create an ice cave than to excavate rock.
 
 3) It is my guess ( and this is just a guess ) that most mammals ( including humans ) will find it relatively easy to adapt to the low gravity of Luna and Mars. I'm not sure about the microgravity of an icy moon or Ceres.
 
