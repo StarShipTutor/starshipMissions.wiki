@@ -18,9 +18,21 @@ It is also critical for spaceX to tackle this challenge since if Starship cannot
 
 ## Antarctic Resupply - Launch Operations
 
+Here are some notional launch sites. I will be using Declan Murphy's simulation platform [Flight Club](https://flightclub.io) to provide a first order estimate of Starship's capabilities to supply South Pole Station and a nearby Mars analog site.
+
 ### Southern Launch Sites
 
+* Ahuriri Point, New Zealand 
+* Cape Town, South Africa
+* Perth, Australia 
+* Stanley, Falkland Islands
+* Valdivia, Chile
 
 ### Northern Launch Sites
 
+* Boca Chica, United States
+* Brest, France
+* Gwangju, South Korea
+* Mojave or Vandenberg, United States
+* Tanegashima, Japan 
 
