@@ -10,6 +10,6 @@ So, for example, an unrefueled Starship could do a Hubble telescope servicing mi
 
 So which of the 100+ shuttle missions should reprised, improved and reflown?
 
-It is worth noting that a fully functional SLS/Orion could not easily perform any of these missions.
+It is worth noting that even a fully functional SLS/Orion could not easily perform any of these missions.
 
 Oh and also, a Starship launch is supposed to be one tenth the cost of a shuttle or SLS launch.
