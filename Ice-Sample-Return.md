@@ -7,6 +7,6 @@ This section will focus on :
 * Collecting ice cores, anywhere in the solar system
 * Collecting water samples from beneath kilometers of ice, anywhere in the solar system
 * Biosafe handling of samples on site
-* Long duration, cryogenic, Biosafe storage and analysis of extraterrestrial samples at a secure lab in Lunar orbit or the Lunar surface
+* Long duration, cryogenic, Biosafe storage and analysis of extraterrestrial samples at a secure facility in Lunar orbit or the Lunar surface
 
 The need for a remote Lunar sample storage and analysis facility is that, while it is almost certainly an over abundance of caution, it will be many decades before we know enough about extraterrestrial biology before any samples can be allowed to interact the the terrestrial biosphere. It is important to remember that the biohazard will be increasing, not decreasing in the early decades of exploration and missions explore ever more likely reservoirs of life in the subsurface waters of Mars and the icy moons.
