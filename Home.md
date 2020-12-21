@@ -17,8 +17,8 @@ Starship is expected to mass 120,000 kg empty and be able to initially transport
 
 ## [Starship Destinations](https://github.com/StarshipTutor/starshipMissions/wiki/Starship-Destinations)
 
-* [Terra](https://github.com/StarshipTutor/starshipMissions/wiki/Antarctic-Resupply)
-* - [Antarctic Resupply](https://github.com/StarshipTutor/starshipMissions/wiki/Starship-at-Terra)
+* [Terra](https://github.com/StarshipTutor/starshipMissions/wiki/Terra)
+* - [Antarctic Resupply](https://github.com/StarshipTutor/starshipMissions/wiki/Antarctic-Resupply)
 * - [Antarctic Mars Analog Site(s)](https://github.com/StarshipTutor/starshipMissions/wiki/Antarctic-Mars-Analog)
 * - [ISS Resupply](https://github.com/StarshipTutor/starshipMissions/wiki/ISS-Resupply)
 
