@@ -2,7 +2,7 @@ These pages are my rough notes, mostly written late at night after a long day. S
 
 In time, the main content will be rewritten, polished and eventually moved to a real blog site that will have much higher production standards.
 
-In the mean time enjoy these notes as I develop these ideas in real time.
+In the mean time, enjoy these notes as I develop these ideas in real time.
 
 Sincerely,
 Russell Cox
