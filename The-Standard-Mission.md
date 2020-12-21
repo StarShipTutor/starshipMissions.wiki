@@ -14,7 +14,7 @@
 
 This mission will need to be run at many locations and many times on Earth in the coming decades to monitor global climate change and practice for extraterrestrial missions.
 
-As starship opens up access, first to Luna then to Mars, then Ceres and finally the icy moons of Jupiter and Saturn, this will be the first sequence of events that must occur before seeing up longer duration exploration or settlement operations.
+As starship opens up access, first to Luna then to Mars, then to Ceres and finally the icy moons of Jupiter and Saturn, this will be the first sequence of events that must occur before seeing up longer duration exploration or settlement operations.
 
 
 
