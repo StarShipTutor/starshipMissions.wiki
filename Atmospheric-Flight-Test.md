@@ -20,9 +20,9 @@ The Starship has much uncharted territory to cover with many more successes and 
 
 ## Interplanetary Atmospheric Operations
 
-1. Aerobraking
-1. Aerocapture
 1. EDL ( Entry, Decent & Landing )
+1. Aerocapture
+1. Aerobraking
 
 ## 21st Century Interplanetary TPS ( Thermal Protection System )
 
