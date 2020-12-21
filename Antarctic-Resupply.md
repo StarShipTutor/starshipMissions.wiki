@@ -13,3 +13,6 @@ This creates two opportunities :
 1. There is a population of 4,000 scientists and engineers, backed by universities and governments, that may be interested in buying Starship supply services as soon as they become available if it allows them to operate at any time of the year.
 
 There is no other company on Earth and no transportation system other than Starship that could take advantage of either opportunity.
+
+This is also a critical challenge for spaceX to tackle since if Starship cannot operate in the South Pole winter it will not likely be able to perform similar operations on Luna or Mars.
+
