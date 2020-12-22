@@ -70,9 +70,6 @@ I am going to divide up the trajectory into three phases : Launch Phase, Transfe
 
 ### Launch Phase
 
-* Deliver spacecraft to the TPIP ( Transfer Phase Entry Point )
-* Deliver spacecraft above the atmosphere ( ~ 100 KM )
-* Null spacecraft rotational velocity due to launch latitude
 
 ### Transfer Phase
 
