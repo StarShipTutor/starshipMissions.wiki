@@ -47,15 +47,15 @@ Let's define some terms :
 **Starship**
 
 * Starship Spacecraft ( Upper stage ) - contains cargo and responsible for EDL and return leg
-* Starship Super Heavy Booster - First stage equivalent to Falcon 9 core, responsible for launch and RTLS
+* Starship Super Heavy Booster - First stage similar to Falcon 9 core, responsible for launch and RTLS
 * midlatitude - compared to the south pole both the northern and southern launch sites are midlatitude 
 * RTLS - Return To Launch Site
 * EDL - Entry, Decent, and Landing
 
 **Starship Launch Configurations**
 
-* Two Stage Launch - refers to using both the spacecraft and super heave booster for launch
-* Single Stage Launch - refers to the spacecraft alone launching itself
+* TSL - Two Stage Launch - refers to using both the spacecraft and super heave booster for launch
+* SSL - Single Stage Launch - refers to the spacecraft alone launching itself
 
 We will not consider expendable configurations. So, the booster will preform an RTLS landing and the spacecraft will safely perform it's own EDL sequence for both the down leg and the return leg.
 
