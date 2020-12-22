@@ -61,7 +61,7 @@ We will not consider expendable configurations. So, the booster will preform an 
 
 **South Pole Resupply Conops**
 
-Conops - [Concept of operations](https://en.wikipedia.org/wiki/Concept_of_operations)
+* Conops - [Concept of operations](https://en.wikipedia.org/wiki/Concept_of_operations)
 
 
 **Trajectory Components**
