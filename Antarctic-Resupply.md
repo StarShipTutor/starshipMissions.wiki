@@ -54,15 +54,24 @@ Let's define some terms :
 
 **Starship Launch Configurations**
 
-* Two Stage Launch refers to using both the spacecraft and super heave booster for launch
-* Single Stage Launch refers to the spacecraft alone launching itself
+* Two Stage Launch - refers to using both the spacecraft and super heave booster for launch
+* Single Stage Launch - refers to the spacecraft alone launching itself
 
-We will not consider expendable configurations. So, the booster will preform an RTLS landing and the spacecraft will safely perform it's own EDL sequence.
+We will not consider expendable configurations. So, the booster will preform an RTLS landing and the spacecraft will safely perform it's own EDL sequence for both the down leg and the return leg.
 
 **Trajectory Components**
 
+I am going to divide up the trajectory into three phases : Launch Phase, Transfer Phase, EDL
+
+### Launch Phase
+
+* Deliver spacecraft to the TPIP ( Transfer Phase Entry Point )
+* Deliver spacecraft above the atmosphere ( ~ 100 KM )
+* Null spacecraft rotational velocity due to launch latitude
+
+### Transfer Phase
 
 
+### EDL Phase
 
-* Spacecraft - Upper stage - contains cargo and responsible for EDL and return leg
-* Super Heavy - First stage equivalent to Falcon 9 core
+
