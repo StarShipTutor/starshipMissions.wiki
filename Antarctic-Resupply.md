@@ -18,7 +18,7 @@ It is also critical for spaceX to tackle this challenge since if Starship cannot
 
 ## Antarctic Resupply - Launch Operations
 
-Here are some notional launch sites. I will be using Declan Murphy's simulation platform [Flight Club](https://flightclub.io) to provide a first order estimate of Starship's capabilities to supply South Pole Station and a nearby Mars analog site.
+Here are some notional launch sites, there are many other choices but this is good starting list. I will be using Declan Murphy's simulation platform [Flight Club](https://flightclub.io) to provide a first order estimate of Starship's capabilities to supply South Pole Station and a nearby Mars analog site.
 
 ### Southern Launch Sites
 
@@ -36,3 +36,35 @@ Here are some notional launch sites. I will be using Declan Murphy's simulation 
 * Mojave or Vandenberg, United States
 * Tanegashima, Japan 
 
+### Launch Operations 
+
+The first launches will almost certainly come out of Boca Chica, Texas to a location several kilometers from South Pole Station as a demonstration in 2023 -24.
+
+We will work up operational outlines for these locations to generate interest and awareness of the global opportunity to support and participate in the Mars Analog Site at the South Pole as a stepping stone to settlements on Luna and Mars.
+
+Let's define some terms : 
+
+**Starship**
+
+* Starship Spacecraft ( Upper stage ) - contains cargo and responsible for EDL and return leg
+* Starship Super Heavy Booster - First stage equivalent to Falcon 9 core
+
+Also, compared to the south pole everything is midlatitude, so I will refer to both the norther and southern launch sites as midlatitude 
+
+**Starship Launch Configurations**
+
+* Two Stage Launch refers to using both the spacecraft and super heave booster for launch
+* Single Stage Launch refers to the spacecraft alone launching itself
+
+We will not consider expendable configurations. So, the booster will preform an RTLS landing and the spacecraft will safely perform it's own EDL sequence.
+
+( **RTLS** - Return To Launch Site, **EDL** - Entry, Decent, and Landing )
+
+
+**Trajectory Components**
+
+
+
+
+* Spacecraft - Upper stage - contains cargo and responsible for EDL and return leg
+* Super Heavy - First stage equivalent to Falcon 9 core
