@@ -57,7 +57,12 @@ Let's define some terms :
 * TSL - Two Stage Launch - refers to using both the spacecraft and super heave booster for launch
 * SSL - Single Stage Launch - refers to the spacecraft alone launching itself
 
-We will not consider expendable configurations. So, the booster will preform an RTLS landing and the spacecraft will safely perform it's own EDL sequence for both the down leg and the return leg.
+We will not consider expendable configurations. So, the booster will preform an RTLS landing and the spacecraft will safely perform it's own EDL sequence for the down leg as well as SSL and EDL for the return leg.
+
+**South Pole Resupply Conops**
+
+
+
 
 **Trajectory Components**
 
