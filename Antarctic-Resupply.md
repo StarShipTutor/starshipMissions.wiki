@@ -43,7 +43,7 @@ Here are some notional launch sites, there are many other choices but this is go
 
 The first launches will almost certainly come out of Boca Chica, Texas to a location several kilometers from South Pole Station as a demonstration in 2023 -24.
 
-We will work up operational outlines for these locations to generate interest and awareness of the global opportunity to support and participate in the Mars Analog Site at the South Pole as a stepping stone to settlements on Luna and Mars.
+We will work up operational outlines for these locations to generate interest and awareness of the global opportunity to support and participate in the Lunar / Mars Analog Site at the South Pole as a stepping stone to settlements on Luna and Mars.
 
 Let's define some terms : 
 
@@ -62,15 +62,39 @@ Let's define some terms :
 
 **Starship Launch Configurations**
 
-We will not consider expendable configurations. So, the booster will preform an RTLS landing and the spacecraft will safely perform it's own EDL sequence for the down leg as well as SSL and EDL for the return leg.
-
 * TSL - Two Stage Launch - refers to using both the spacecraft and super heave booster for launch
 * SSL - Single Stage Launch - refers to the spacecraft alone launching itself
 
+We will not consider expendable configurations. 
+
+The booster will preform an RTLS landing and the spacecraft will safely perform it's own EDL sequence for the down leg as well as SSL and EDL for the up leg.
+
+### Down Leg Launches 
+
+* Northern Launch Sites, will be TSL to maximize payload and fuel delivery
+* Southern Launch Sites, may be able to use SSL or TSL launch configuration
+
+The requirement is for the Starship to land with enough fuel to get back to the world and enough payload to make the trip worth while. It would also be very nice if there was enough capacity for substantial payload on the up leg trip as well. We are trying to model routine trips to remote locations that will require cargo in both directions to be truly operational.
+
+### Up Leg Launches 
+
+It is very unlikely that there will ever be Supper Heavy Boosters in Antartica, so all up leg launches will be SSL, but it is very likely that eventually there will be ISRU refueling for the Starship Spacecraft in Antartica. After all, the whole point is to simulate an ISRU fueling site on Mars.
+
+**Up Leg - One Hop or Two?**
+
+
+
+* Northern Launch Sites, will be TSL to maximize payload and fuel delivery
+* Southern Launch Sites, may be able to use SSL or TSL launch configuration
 
 
 
 
+
+
+
+
+***
 
 **Trajectory Components**
 
