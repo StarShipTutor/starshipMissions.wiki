@@ -49,19 +49,24 @@ Let's define some terms :
 * Starship Spacecraft ( Upper stage ) - contains cargo and responsible for EDL and return leg
 * Starship Super Heavy Booster - First stage similar to Falcon 9 core, responsible for launch and RTLS
 * midlatitude - compared to the south pole both the northern and southern launch sites are midlatitude 
+* Down Leg - Launching from a midlatitude site to an antarctic LZ
+* Up Leg - Launching from an antarctic site to a midlatitude LZ
 * RTLS - Return To Launch Site
 * EDL - Entry, Decent, and Landing
 
 **Starship Launch Configurations**
-
-* TSL - Two Stage Launch - refers to using both the spacecraft and super heave booster for launch
-* SSL - Single Stage Launch - refers to the spacecraft alone launching itself
 
 We will not consider expendable configurations. So, the booster will preform an RTLS landing and the spacecraft will safely perform it's own EDL sequence for the down leg as well as SSL and EDL for the return leg.
 
 **South Pole Resupply Conops**
 
 * Conops - [Concept of operations](https://en.wikipedia.org/wiki/Concept_of_operations)
+* TSL - Two Stage Launch - refers to using both the spacecraft and super heave booster for launch
+* SSL - Single Stage Launch - refers to the spacecraft alone launching itself
+
+
+
+
 
 
 **Trajectory Components**
