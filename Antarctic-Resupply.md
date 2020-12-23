@@ -36,7 +36,7 @@ Here are some notional launch sites, there are many other choices but this is go
 * Mojave or Vandenberg, United States
 * Tanegashima, Japan 
 
-### South Pole Resupply ConOps
+## Antarctic Resupply - ConOps
 
 * ConOps - [Concept of Operations](https://en.wikipedia.org/wiki/Concept_of_Operations)
 
