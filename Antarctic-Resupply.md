@@ -42,12 +42,19 @@ The first launches will almost certainly come out of Boca Chica, Texas to a loca
 
 We will work up operational outlines for these locations to generate interest and awareness of the global opportunity to support and participate in the Mars Analog Site at the South Pole as a stepping stone to settlements on Luna and Mars.
 
+**South Pole Resupply Conops**
+
+* Conops - [Concept of operations](https://en.wikipedia.org/wiki/Concept_of_operations)
+
 Let's define some terms : 
 
 **Starship**
 
 * Starship Spacecraft ( Upper stage ) - contains cargo and responsible for EDL and return leg
 * Starship Super Heavy Booster - First stage similar to Falcon 9 core, responsible for launch and RTLS
+
+**Trajectories**
+
 * midlatitude - compared to the south pole both the northern and southern launch sites are midlatitude 
 * Down Leg - Launching from a midlatitude site to an antarctic LZ
 * Up Leg - Launching from an antarctic site to a midlatitude LZ
@@ -58,9 +65,6 @@ Let's define some terms :
 
 We will not consider expendable configurations. So, the booster will preform an RTLS landing and the spacecraft will safely perform it's own EDL sequence for the down leg as well as SSL and EDL for the return leg.
 
-**South Pole Resupply Conops**
-
-* Conops - [Concept of operations](https://en.wikipedia.org/wiki/Concept_of_operations)
 * TSL - Two Stage Launch - refers to using both the spacecraft and super heave booster for launch
 * SSL - Single Stage Launch - refers to the spacecraft alone launching itself
 
