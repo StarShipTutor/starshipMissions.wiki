@@ -77,7 +77,7 @@ The requirement is for the Starship to land with enough fuel to get back to the 
 
 ### Up Leg Launches 
 
-It is very unlikely that there will ever be Supper Heavy Boosters in Antartica, so all up leg launches will be SSL, but it is very likely that eventually there will be ISRU refueling for the Starship Spacecraft in Antartica. After all, the whole point is to simulate an ISRU fueling site on Mars.
+It is very unlikely that there will ever be Supper Heavy Boosters in Antartica, so all up leg launches will be SSL, but it is very likely that eventually there will be ISRU refueling for the Starship Spacecraft in Antartica. After all, the whole point is to simulate an ISRU fueling site on Luna and Mars.
 
 **Up Leg - One Hop or Two?**
 
