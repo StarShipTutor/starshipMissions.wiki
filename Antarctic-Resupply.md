@@ -3,7 +3,7 @@
 In the summer the [South Pole Station](https://en.wikipedia.org/wiki/Amundsen%E2%80%93Scott_South_Pole_Station?wprov=sfti1 ) has a population of 4,000, mostly scientists and engineers.
 
 In the winter the South Pole Station experiences Mars like temperatures of -76 F (- 60 C).
-This means that aircraft cannot operate in the winter, the station cannot be resupplied and the population drops to a 1,000 hardy soles  who are trapped there for the entire winter. This means that there are facilities for 3,000 scientists and engineers in a Mars like setting that go unused every winter.
+This means that aircraft cannot operate in the winter, the station cannot be resupplied and the population drops to a 1,000 hardy souls  who are trapped there for the entire winter. This means that there are facilities for 3,000 scientists and engineers in a Mars like setting that go unused every winter.
 
 Starship is the only vehicle that can resupply the South Pole Station in winter.
 
