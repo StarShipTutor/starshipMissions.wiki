@@ -82,30 +82,16 @@ It is very unlikely that there will ever be Supper Heavy Boosters in Antartica, 
 
 **Up Leg - One Hop or Two?**
 
+The first requirement for any of this to make sense is that the Starship Spacecraft must land in Antartica with enough fuel remaining to perform an SSL back to a souther launch site. If we can't reuse the reusable spacecraft this doesn't work.
 
+**The Two Hop Up Leg**
 
-* Northern Launch Sites, will be TSL to maximize payload and fuel delivery
-* Southern Launch Sites, may be able to use SSL or TSL launch configuration
+The two hop up leg is when the Spacecraft does an SSL from Antartica to a southern launch site, gets refueled and does a second hop back to the SpaceX launch site back in Texas for analysis and refurbishment.
 
+**The One Hop Up Leg**
 
+It may be possible to send an empty spacecraft down to Antartica and have it hop back to Texas in one go. If that is the case, then they will start there. But the goal will quickly shift to maximizing the payload on both the down and the up legs and that will almost certainly lead to the two hop scenario until there is refueling in Antartica.
 
+So, we will be working up first order simulations for a probable first generation Starship for all of these launch sites and configurations to see what can work as soon as possible.
 
-
-
-
-
-***
-
-**Trajectory Components**
-
-I am going to divide up the trajectory into three phases : Launch Phase, Transfer Phase, EDL
-
-### Launch Phase
-
-
-### Transfer Phase
-
-
-### EDL Phase
-
-
+We haven't done the calculations yet, but what I've seen so far suggests that even a modestly capable Starship changes everything.
