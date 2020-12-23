@@ -81,7 +81,7 @@ It is very unlikely that there will ever be Supper Heavy Boosters in Antartica, 
 
 **Up Leg - One Hop or Two?**
 
-The first requirement for any of this to make sense is that the Starship Spacecraft must land in Antartica with enough fuel remaining to perform an SSL back to a souther launch site. If we can't reuse the reusable spacecraft this doesn't work.
+The first requirement for any of this to make sense is that the Starship Spacecraft must land in Antartica with enough fuel remaining to perform an SSL back to a southern launch site. If we can't reuse the reusable spacecraft this doesn't work.
 
 **The Two Hop Up Leg**
 
