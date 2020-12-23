@@ -36,15 +36,14 @@ Here are some notional launch sites, there are many other choices but this is go
 * Mojave or Vandenberg, United States
 * Tanegashima, Japan 
 
-### Launch Operations 
+### South Pole Resupply ConOps
+
+* ConOps - [Concept of Operations](https://en.wikipedia.org/wiki/Concept_of_Operations)
+
 
 The first launches will almost certainly come out of Boca Chica, Texas to a location several kilometers from South Pole Station as a demonstration in 2023 -24.
 
 We will work up operational outlines for these locations to generate interest and awareness of the global opportunity to support and participate in the Mars Analog Site at the South Pole as a stepping stone to settlements on Luna and Mars.
-
-**South Pole Resupply Conops**
-
-* Conops - [Concept of operations](https://en.wikipedia.org/wiki/Concept_of_operations)
 
 Let's define some terms : 
 
