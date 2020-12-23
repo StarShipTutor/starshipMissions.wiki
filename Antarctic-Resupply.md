@@ -18,7 +18,7 @@ It is also critical for spaceX to tackle this challenge since if Starship cannot
 
 ## Antarctic Resupply - Launch Operations
 
-Here are some notional launch sites, there are many other choices but this is good starting list. I will be using Declan Murphy's simulation platform [Flight Club](https://flightclub.io) to provide a first order estimate of Starship's capabilities to supply South Pole Station and a nearby Lunar / Mars analog site.
+Here are some notional launch sites, there are many other choices but this is a good starting list. I will be using Declan Murphy's simulation platform [Flight Club](https://flightclub.io) to provide a first order estimate of Starship's capabilities to supply South Pole Station and a nearby Lunar / Mars analog site.
 
 ### Southern Launch Sites
 
