@@ -54,7 +54,7 @@ Let's define some terms :
 * RTLS - Return To Launch Site
 * EDL - Entry, Decent, and Landing
 * midlatitude - compared to the south pole both the northern and southern launch sites are midlatitude 
-* Starship Spacecraft ( Upper stage ) - contains cargo and is responsible for EDL and the up leg
+* Starship Spacecraft ( Upper stage ) - contains cargo and fuel and is responsible for EDL and the first hop of the up leg
 * Starship Super Heavy Booster - First stage similar to Falcon 9 core, responsible for launch on the down leg and RTLS
 
 **Trajectories**
