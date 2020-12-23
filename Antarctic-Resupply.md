@@ -43,7 +43,7 @@ Here are some notional launch sites, there are many other choices but this is go
 
 The first launches will almost certainly come out of Boca Chica, Texas to a location several kilometers from South Pole Station as a demonstration in 2023 -24.
 
-We will work up operational outlines for the above locations to generate interest and awareness of the global opportunity to support and participate in the Lunar / Mars Analog Site at the South Pole as a stepping stone to settlements on Luna and Mars.
+We will work up operational outlines for the above launch sites to generate interest and awareness of the global opportunity to support and participate in the Lunar / Mars Analog Site at the South Pole as a stepping stone to settlements on Luna and Mars.
 
 Let's define some terms : 
 
