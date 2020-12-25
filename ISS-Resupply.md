@@ -2,7 +2,7 @@ The full flight test program to develop and certify the starship will take years
 
 To be sure there will be private crews and test pilot  / astronauts that will accept much higher risk but it will be a long time before you send 100 college students on a semester abroad in Cislunar space.
 
-However, there is a very clever way to start using Starship to fly crew and cargo to ISS long before the system is fully certified.
+However, there is a very clever way to start using Starship to fly crew and cargo to ISS long before the Starship system is fully certified.
 
 First you need to certify a fully automated Cargo Starship to deliver crews safely to low Earth orbit, no promises about how safe it is to land or perform long duration space operations.
 
